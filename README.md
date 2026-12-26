@@ -57,7 +57,8 @@ wealthscope 在线试用：[meego2016.github.io/wealthscope](https://meego2016.g
 ## 联系
 
 - GitHub：https://github.com/Meego2016
-- 微信公众号：慧安实验室（硬科技技术科普）
+- 微信公众号：慧安实验室
+- Bilibili：蘑菇工作室
 
 <!-- 补充你的博客、LinkedIn 或邮箱链接后取消注释
 - 博客：
