@@ -19,18 +19,6 @@
 
 wealthscope 在线试用：[meego2016.github.io/wealthscope](https://meego2016.github.io/wealthscope/)（MIT，v1.1.2）
 
-### 在建 / 待开源
-
-以下为本地项目，尚未推到 GitHub。陆续开源并 Pin 4–6 个，可进一步补齐作品集。
-
-| 项目 | 定位 |
-| --- | --- |
-| AMD 桌面显卡性能排行榜 | 以 RX 9090 XT = 100 分为基准的结构化性能对比 |
-| 全球航空公司机队规模排名 | 通过 IATA 代码匹配、CSV 数据源驱动的排名页 |
-| DJI 无人机机型库 | 覆盖 49 个机型，按系列与发布时间组织 |
-| 指数趋势追踪 | SPX 与 IXIC 长周期业绩图，实时数据源 |
-| QDII 定投分析 | 指数、板块、个股与止盈止损检查的结构化报告 |
-
 ## 技术栈
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
